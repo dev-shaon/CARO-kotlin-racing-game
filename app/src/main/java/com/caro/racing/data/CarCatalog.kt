@@ -14,6 +14,8 @@ object CarCatalog {
         0xFF00ACC1, 0xFFEC407A, 0xFF6D4C41, 0xFF546E7A, 0xFFECEFF1, 0xFF263238
     )
 
+    
+
     val cars: List<Car> = (0 until 100).map { build(it) }
 
     fun byId(id: Int): Car = cars[id.coerceIn(0, cars.size - 1)]
